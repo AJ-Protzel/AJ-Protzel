@@ -12,11 +12,11 @@ Looking for: software engineer, automation and QA automation roles
 | Project | Impact | Stack |
 |---|---|---|
 | [Norns](https://github.com/AJ-Protzel/norns-showcase) | Daily-use finance and operations platform: bank sync every 4 hours, mail sorted every 5 minutes, failures flagged on screen | TypeScript, Supabase, PostgreSQL |
-| [Apply Engine](https://github.com/AJ-Protzel/apply-engine) | 10,442 postings filtered to 402, every drop explained, 164 tests | Python, pytest, REST APIs |
-| [Transaction Sweep Agent](https://github.com/AJ-Protzel/lesson-02-txn-sweep-agent) | LLM agent scored against hand-computed SQL answers: 25 of 27, then 9 of 9 | Python, PostgreSQL, Anthropic API |
 | [Road To](https://github.com/AJ-Protzel/road-to) ([live demo](https://road-to.pages.dev)) | Event weekend on one phone page: timeline, maps, guests, costs | JavaScript, Cloudflare Pages |
 | [Transaction Pipeline](https://github.com/AJ-Protzel/Transaction-Pipeline) | Five bank formats into one categorized dataset, tested in CI | Python, GitHub Actions |
+| [Transaction Sweep Agent](https://github.com/AJ-Protzel/lesson-02-txn-sweep-agent) | LLM agent scored against hand-computed SQL answers | Python, PostgreSQL, Anthropic API |
 | [CSV Q&A Agent](https://github.com/AJ-Protzel/lesson-01-csv-qa-agent) | Plain-English questions answered by generated, graded pandas | Python, pandas |
+| [Apply Engine](https://github.com/AJ-Protzel/apply-engine) | Thousands of postings filtered to high-match roles, every drop explained, 160+ tests | Python, pytest, REST APIs |
 
 ## More
 
