@@ -1,28 +1,30 @@
 # Adrien Protzel
 
 **Software engineer. M.Eng. Computer Science, Oregon State (3.93 GPA).**
-I build full-stack apps, scheduled data pipelines and LLM evaluation harnesses
-in Python, TypeScript and SQL.
 
-Looking for: software engineer, automation and QA automation roles
-(Sacramento area, Vancouver BC, or remote).
+- Builds, tests and deploys full-stack apps, scheduled data pipelines and LLM
+  evaluation harnesses in Python, TypeScript and SQL.
+- 15 months reviewing and debugging AI-generated code in Python, C++,
+  JavaScript and HTML.
+- Looking for: software engineer, automation and QA automation roles
+  (Sacramento area, Vancouver BC, or remote).
 
 ## Featured
 
 | Project | Impact | Stack |
 |---|---|---|
-| [Norns](https://github.com/AJ-Protzel/norns-showcase) | Daily-use finance and operations platform: bank sync every 4 hours, mail sorted every 5 minutes, failures flagged on screen | TypeScript, Supabase, PostgreSQL |
-| [Road To](https://github.com/AJ-Protzel/road-to) ([live demo](https://road-to.pages.dev)) | Event weekend on one phone page: timeline, maps, guests, costs | JavaScript, Cloudflare Pages |
-| [Transaction Pipeline](https://github.com/AJ-Protzel/Transaction-Pipeline) | Five bank formats into one categorized dataset, tested in CI | Python, GitHub Actions |
-| [Transaction Sweep Agent](https://github.com/AJ-Protzel/lesson-02-txn-sweep-agent) | LLM agent scored against hand-computed SQL answers | Python, PostgreSQL, Anthropic API |
-| [CSV Q&A Agent](https://github.com/AJ-Protzel/lesson-01-csv-qa-agent) | Plain-English questions answered by generated, graded pandas | Python, pandas |
-| [Apply Engine](https://github.com/AJ-Protzel/apply-engine) | Thousands of postings filtered to high-match roles, every drop explained, 160+ tests | Python, pytest, REST APIs |
+| [Norns](https://github.com/AJ-Protzel/norns-showcase) ([live demo](https://aj-protzel.github.io/norns-showcase/)) | Finance and operations platform in daily use: 10,000+ records, bank sync every 4 hours, mail sorted every 5 minutes, failed runs flagged on screen | TypeScript, Supabase, PostgreSQL |
+| [Road To](https://github.com/AJ-Protzel/road-to) ([live demo](https://road-to.pages.dev)) | Ran a real wedding weekend from one phone page: timeline, maps, packing boxes, guests, vendors, costs | JavaScript, Cloudflare Pages |
+| [Transaction Sweep Agent](https://github.com/AJ-Protzel/lesson-02-txn-sweep-agent) | LLM agent graded against hand-computed SQL answers: 25 of 27 runs, then 9 of 9 | Python, PostgreSQL, Anthropic API |
+| [Apply Engine](https://github.com/AJ-Protzel/apply-engine) | 10,442 postings to 402 matches, every drop logged by rule; 164 tests caught two silent connector bugs | Python, pytest, REST APIs |
+| [Transaction Pipeline](https://github.com/AJ-Protzel/Transaction-Pipeline) | Five bank export formats into one categorized dataset, tested in CI | Python, GitHub Actions |
+| [CSV Q&A Agent](https://github.com/AJ-Protzel/lesson-01-csv-qa-agent) | Plain-English questions answered by generated pandas: 10 of 10 on two models | Python, pandas |
 
 ## More
 
 | Project | What it is |
 |---|---|
-| [Wedding Tracker](https://github.com/AJ-Protzel/wedding-tracker) | One-page wedding planner on Supabase |
+| [Wedding Tracker](https://github.com/AJ-Protzel/wedding-tracker) | Earlier wedding planner: costs, gifts, guests and lodging on one page |
 | [Database Storage Manager](https://github.com/AJ-Protzel/Spring-2025-CS540-Database-Management-Systems) | C++ slotted pages, buffer and hash index (CS 540) |
 | [SpeedScore](https://github.com/AJ-Protzel/Spring-2026-CS561-Software-Engineering-Methods) | Team features, Playwright tests, code inspections |
 | [GLSL Shaders](https://github.com/AJ-Protzel/Winter-2026-CS557-Computer-Graphics-Shaders) | Lighting, noise, refraction and ray marching |
@@ -32,7 +34,7 @@ Looking for: software engineer, automation and QA automation roles
 
 ## Tools
 
-- **Languages:** Python, TypeScript, JavaScript, SQL, C++, Java
+- **Languages:** Python, TypeScript, JavaScript, SQL, C++, Java, HTML
 - **Data:** PostgreSQL, Supabase, SQLite, pandas, PySpark
 - **Automation and AI:** GitHub Actions, Apps Script, Zapier, Anthropic API, Claude Code, MCP
 - **Testing and delivery:** pytest, Playwright, Git, Cloudflare Pages
